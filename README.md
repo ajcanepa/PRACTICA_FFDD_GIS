@@ -54,6 +54,9 @@ Para la entrega, deberéis fijaros en:
 
 ### Hall of Fame - Seminarios
 
+##### Edición 2026-2027
+*  [Estrés térmico y la incidencia cardiovascular aguda](https://github.com/nlc1003/Seminario_NASA_Corazon_Lunar)
+
 ##### Edición 2025-2026
 *  [Biodiversidad y sistema inmune](https://github.com/carmengamarra27/Seminario_fuentes_C/)
 *  [Enfermedades de Transmisión Sexual y temperatura](https://github.com/nma1014/Incidencia_ETS_Y_Temperatura)
