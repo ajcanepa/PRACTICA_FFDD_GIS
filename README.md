@@ -56,6 +56,7 @@ Para la entrega, deberéis fijaros en:
 
 ##### Edición 2026-2027
 *  [Estrés térmico y la incidencia cardiovascular aguda](https://github.com/nlc1003/Seminario_NASA_Corazon_Lunar)
+*  [El lado invisible del progreso urbano](https://github.com/cfr1012/Seminario-Fuentes-de-Datos)
 
 ##### Edición 2025-2026
 *  [Biodiversidad y sistema inmune](https://github.com/carmengamarra27/Seminario_fuentes_C/)
