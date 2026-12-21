@@ -48,3 +48,6 @@ Practica_PubMed_Query/NCBI_PUBMED_APIKEY.txt
 PROFESOR/
 *.RData
 *.rds
+
+# Script para instalar en el ordenador del profesor
+INSTALAR_PAQUETES_PROFESOR.R
