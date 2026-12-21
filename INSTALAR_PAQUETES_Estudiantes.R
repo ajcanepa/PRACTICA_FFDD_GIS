@@ -25,7 +25,8 @@ local({
   # * Configuración ---------------------------------------------------------
 
   # Carpetas que no forman parte de las prácticas de los estudiantes
-  carpetas_excluidas <- c("PROFESOR", "renv", "packrat")
+  # Si tenéis carpetas en el repositorio, que no queréis que el script lea, deberéis mencionarlas
+  carpetas_excluidas <- c("renv", "packrat")
 
   # Paquetes que el código menciona, pero que no hacen falta en las prácticas
   # (en Ómicas aparecen como ejemplo que "no ejecutaremos hoy")
